@@ -39,6 +39,8 @@ INSTALLED_APPS = [
     "doctors",
     "appointments",
     "diagnostics",
+    "billing",
+    "prescriptions",
 ]
 
 MIDDLEWARE = [

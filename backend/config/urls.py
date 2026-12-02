@@ -25,6 +25,7 @@ urlpatterns = [
     path("api/v1/", include("tenants.urls")),
     path("api/v1/", include("accounts.urls")),
     path("api/v1/", include("doctors.urls")),
+    path("api/v1/", include("appointments.urls")),
 
     # Swagger API Documentation (Swagger Only)
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
